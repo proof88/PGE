@@ -206,7 +206,7 @@ namespace pge_network {
     {
         pge_network::PgePacket::initPktBasic(pkt, MsgApp::id, connHandleServerSide, autoFill);
         
-        // need to zero these members cause autoFill might be set to NONE
+        // need to zero these members cause autoFill might be NONE
         pge_network::PgePacket::getMessageAppArea(pkt).m_nMessageCount = 0;
         pge_network::PgePacket::getMessageAppArea(pkt).m_nActualMessagesAreaLength = 0;
     }
